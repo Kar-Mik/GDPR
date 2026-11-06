@@ -69,6 +69,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-413/23 P EIOD / SRB](../zrodla/orzecznictwo/tsue/c-413-23-p.md) – TSUE (pierwsza izba), 2025-09-04
 - Orzecznictwo: [C-492/23 X / Russmedia Digital, Inform Media Press](../zrodla/orzecznictwo/tsue/c-492-23.md) – TSUE (wielka izba), 2025-12-02
 - Decyzje organów: ["EROD 1/2021" "WhatsApp – przejrzystość"](../zrodla/decyzje-organow/edpb-art65/2021-07-28-1-2021.md) – EROD, 2021-07-28
+- Decyzje organów: ["Google – reklamy w Gmailu i cookies przy zakładaniu konta"](../zrodla/decyzje-organow/fr-cnil/2025-09-01-google-gmail-cookies.md) – CNIL (FR), 2025-09-01
 - Wytyczne: [WP251 rev.01 "Wytyczne w sprawie zautomatyzowanego podejmowania decyzji w indywidualnych przypadkach i profilowania do celów rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-02-wp251-profilowanie-art-22.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-02-06
 - Wytyczne: [05/2020 "Wytyczne 05/2020 dotyczące zgody na mocy rozporządzenia 2016/679"](../zrodla/wytyczne/edpb/2020-05-wytyczne-05-2020-zgoda.md) – EROD, 2020-05-04
 - Wytyczne: [07/2020 "Wytyczne 07/2020 dotyczące pojęć administratora i podmiotu przetwarzającego zawartych w RODO"](../zrodla/wytyczne/edpb/2020-07-wytyczne-07-2020-administrator-podmiot-przetwarzajacy.md) – EROD, 2021-07-07
@@ -110,6 +111,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["ZSPR.421.7.2019" "nakaz, nałożenie kary (201 559,50 zł) – art. 5, 6, 24 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspr_421_7-2019.md) – Prezes UODO, 2019-10-16
 - Decyzje organów: ["ZSPU.421.3.2019" "nakaz, nałożenie kary (40.000 zł) – art. 5, 24, 28, 30, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspu_421_3-2019.md) – Prezes UODO, 2019-10-18
 - Decyzje organów: ["DKN.5112.13.2020" "nakaz, umorzenie, nałożenie kary (100 000 zł) – art. 5, 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2020/dkn_5112_13-2020.md) – Prezes UODO, 2020-08-24
+- Decyzje organów: ["H&M – profilowanie pracowników centrum serwisowego w Norymberdze"](../zrodla/decyzje-organow/de-hmbbfdi/2020-10-01-hm-pracownicy.md) – HmbBfDI (DE), 2020-10-01
 - Decyzje organów: ["EROD 1/2021" "WhatsApp – przejrzystość"](../zrodla/decyzje-organow/edpb-art65/2021-07-28-1-2021.md) – EROD, 2021-07-28
 - Decyzje organów: ["DKN.5131.51.2021" "nałożenie kary (10.000 zł) – art. 5 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/dkn_5131_51-2021.md) – Prezes UODO, 2022-05-31
 - Decyzje organów: ["DKN.5131.8.2022" "nałożenie kary (8 000 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/dkn_5131_8-2022.md) – Prezes UODO, 2022-11-02
@@ -122,15 +124,20 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["EROD 2/2023" "TikTok – dane dzieci, ustawienia domyślne i projektowanie"](../zrodla/decyzje-organow/edpb-art65/2023-08-02-2-2023.md) – EROD, 2023-08-02
 - Decyzje organów: ["DKN.5131.26.2023" "nałożenie kary (35 000 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_26-2023.md) – Prezes UODO, 2023-11-30
 - Decyzje organów: ["DKN.5131.32.2023" "nakaz, nałożenie kary (100 000 zł) – art. 5, 9, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_32-2023.md) – Prezes UODO, 2023-12-20
+- Decyzje organów: ["Amazon France Logistique – nadmierny monitoring pracowników magazynów"](../zrodla/decyzje-organow/fr-cnil/2024-01-amazon-france-logistique.md) – CNIL (FR), 2024-01
 - Decyzje organów: ["ZSPR.421.2.2019 ZSPR.405.67.2019" "umorzenie, nałożenie kary (3 819 960 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/zspr_405_67-2019.md) – Prezes UODO, 2024-01-17
 - Decyzje organów: ["DKN.5131.32.2022" "nakaz, nałożenie kary (10 913 zł) – art. 5, 32, 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_32-2022.md) – Prezes UODO, 2024-04-24
 - Decyzje organów: ["DKN.5131.29.2023" "nakaz, nałożenie kary (238 345 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_29-2023.md) – Prezes UODO, 2024-04-29
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
 - Decyzje organów: ["DKN.5131.57.2022" "nakaz, nałożenie kary (40.000 zł) – art. 5, 32, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_57-2022.md) – Prezes UODO, 2024-06-13
 - Decyzje organów: ["DKN.5131.33.2023" "nakaz, nałożenie kary (85.000 zł) – art. 5, 9, 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_33-2023.md) – Prezes UODO, 2024-09-02
 - Decyzje organów: ["DKN.5131.1.2021" "nakaz, nałożenie kary (353 589 zł) – art. 5, 28, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_1-2021.md) – Prezes UODO, 2024-10-09
 - Decyzje organów: ["DKN.5131.35.2021" "nałożenie kary (15.000 zł + 20.000 zł + 24.882,21 zł) – art. 5, 28, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_35-2021.md) – Prezes UODO, 2024-10-10
+- Decyzje organów: ["LinkedIn Ireland – reklama behawioralna bez podstawy prawnej"](../zrodla/decyzje-organow/ie-dpc/2024-10-24-linkedin.md) – DPC (IE), 2024-10-24
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Decyzje organów: ["DKN.5130.2415.2020" "nałożenie kary (1 527 855,00 zł + 20 037,00 zł) – art. 5, 28, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5130_2415-2020.md) – Prezes UODO, 2024-11-12
 - Decyzje organów: ["DKN.5131.9.2024" "nakaz, nałożenie kary (24 555 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_9-2024.md) – Prezes UODO, 2024-11-12
+- Decyzje organów: ["Foodinho – algorytmy zarządzania pracą dostawców (riderów), biometria, geolokalizacja"](../zrodla/decyzje-organow/it-garante/2024-11-22-foodinho-riderzy.md) – Garante (IT), 2024-11-22
 - Decyzje organów: ["DKN.5131.4.2024" "nałożenie kary (687 534,75 zł + 458 356,50 zł) – art. 5, 9, 13, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_4-2024.md) – Prezes UODO, 2025-01-17
 - Decyzje organów: ["DKN.5131.1.2025" "nałożenie kary (100 000 zł + 27 124 816 zł) – art. 5, 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_1-2025.md) – Prezes UODO, 2025-03-17
 - Decyzje organów: ["DKN.5131.10.2023" "nakaz, nałożenie kary (29 043 zł + 4 630 zł) – art. 5, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_10-2023.md) – Prezes UODO, 2025-04-01
@@ -218,7 +225,9 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["ZSPR.421.7.2019" "nakaz, nałożenie kary (201 559,50 zł) – art. 5, 6, 24 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspr_421_7-2019.md) – Prezes UODO, 2019-10-16
 - Decyzje organów: ["DKN.5112.7.2020" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2020/dkn_5112_7-2020.md) – Prezes UODO, 2020-06-30
 - Decyzje organów: ["DKN.5112.13.2020" "nakaz, umorzenie, nałożenie kary (100 000 zł) – art. 5, 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2020/dkn_5112_13-2020.md) – Prezes UODO, 2020-08-24
+- Decyzje organów: ["H&M – profilowanie pracowników centrum serwisowego w Norymberdze"](../zrodla/decyzje-organow/de-hmbbfdi/2020-10-01-hm-pracownicy.md) – HmbBfDI (DE), 2020-10-01
 - Decyzje organów: ["EROD Urgent 01/2021" "Facebook – wniosek Hamburga o pilne środki (WhatsApp)"](../zrodla/decyzje-organow/edpb-art65/2021-07-12-pilna-01-2021.md) – EROD, 2021-07-12
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["ZSPR.440.280.2018" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/zspr_440_280-2018.md) – Prezes UODO, 2022-02-22
 - Decyzje organów: ["DS.523.1235.2021" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_1235-2021.md) – Prezes UODO, 2022-03-02
 - Decyzje organów: ["ZWOS.440.3951.2019" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/zwos_440_3951-2019.md) – Prezes UODO, 2022-05-16
@@ -231,7 +240,11 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["DS.523.3215.2022" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_3215-2022.md) – Prezes UODO, 2022-12-14
 - Decyzje organów: ["DS.523.2244.2022" "nakaz – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/ds_523_2244-2022.md) – Prezes UODO, 2023-03-10
 - Decyzje organów: ["EROD Urgent 01/2023" "Meta – zakaz reklamy behawioralnej (wniosek Norwegii)"](../zrodla/decyzje-organow/edpb-art65/2023-10-27-pilna-01-2023.md) – EROD, 2023-10-27
+- Decyzje organów: ["Amazon France Logistique – nadmierny monitoring pracowników magazynów"](../zrodla/decyzje-organow/fr-cnil/2024-01-amazon-france-logistique.md) – CNIL (FR), 2024-01
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
 - Decyzje organów: ["DS.523.5648.2023" "upomnienie – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/ds_523_5648-2023.md) – Prezes UODO, 2024-09-17
+- Decyzje organów: ["LinkedIn Ireland – reklama behawioralna bez podstawy prawnej"](../zrodla/decyzje-organow/ie-dpc/2024-10-24-linkedin.md) – DPC (IE), 2024-10-24
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Decyzje organów: ["DKN.5131.1.2025" "nałożenie kary (100 000 zł + 27 124 816 zł) – art. 5, 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_1-2025.md) – Prezes UODO, 2025-03-17
 - Decyzje organów: ["DS.523.4750.2023" "umorzenie, nałożenie kary (75.000 zł) – art. 6, 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/ds_523_4750-2023.md) – Prezes UODO, 2025-03-19
 - Decyzje organów: ["DKN.5112.6.2020" "nałożenie kary (18 416 400 zł) – art. 6 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5112_6-2020.md) – Prezes UODO, 2025-07-23
@@ -264,6 +277,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Prawo polskie: [art. 400 PKE "Art. 400 Prawa komunikacji elektronicznej – zgoda – odesłanie do przepisów o ochronie danych osobowych"](../zrodla/pl/prawo-komunikacji-elektronicznej/art-400.md) – Sejm RP, 2024-07-12
 - Orzecznictwo: [C-673/17 Planet49](../zrodla/orzecznictwo/tsue/c-673-17.md) – TSUE (wielka izba), 2019-10-01
 - Orzecznictwo: [C-61/19 Orange România](../zrodla/orzecznictwo/tsue/c-61-19.md) – TSUE (druga izba), 2020-11-11
+- Decyzje organów: ["Google – reklamy w Gmailu i cookies przy zakładaniu konta"](../zrodla/decyzje-organow/fr-cnil/2025-09-01-google-gmail-cookies.md) – CNIL (FR), 2025-09-01
 - Wytyczne: [2/2019 "Wytyczne 2/2019 w sprawie przetwarzania danych osobowych na podstawie art. 6 ust. 1 lit. b) RODO w kontekście świadczenia usług online na rzecz osób, których dane dotyczą"](../zrodla/wytyczne/edpb/2019-10-wytyczne-2-2019-art-6-1-b-uslugi-online.md) – EROD, 2019-10-08
 - Wytyczne: [05/2020 "Wytyczne 05/2020 dotyczące zgody na mocy rozporządzenia 2016/679"](../zrodla/wytyczne/edpb/2020-05-wytyczne-05-2020-zgoda.md) – EROD, 2020-05-04
 - Wytyczne: [03/2022 "Wytyczne 03/2022 dotyczące zwodniczych wzorców projektowych w interfejsach platform mediów społecznościowych: jak je rozpoznawać i jak ich unikać"](../zrodla/wytyczne/edpb/2023-02-wytyczne-03-2022-zwodnicze-wzorce-projektowe.md) – EROD, 2023-02-14
@@ -273,6 +287,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 
 - Tezy: [Klauzule otwarte RODO – mapowanie na prawo polskie](klauzule-otwarte.md) – –, 2026-10-08
 - Prawo polskie: [art. 400 PKE "Art. 400 Prawa komunikacji elektronicznej – zgoda – odesłanie do przepisów o ochronie danych osobowych"](../zrodla/pl/prawo-komunikacji-elektronicznej/art-400.md) – Sejm RP, 2024-07-12
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Wytyczne: [05/2020 "Wytyczne 05/2020 dotyczące zgody na mocy rozporządzenia 2016/679"](../zrodla/wytyczne/edpb/2020-05-wytyczne-05-2020-zgoda.md) – EROD, 2020-05-04
 
 ## Art. 9
@@ -294,12 +309,15 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-492/23 X / Russmedia Digital, Inform Media Press](../zrodla/orzecznictwo/tsue/c-492-23.md) – TSUE (wielka izba), 2025-12-02
 - Orzecznictwo: [C-474/24 AR i in. / NADA Austria](../zrodla/orzecznictwo/tsue/c-474-24.md) – TSUE (wielka izba), 2026-07-14
 - Decyzje organów: ["ZSZZS.440.768.2018" "nakaz, nałożenie kary (20 000,00 zł) – art. 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2020/zszzs_440_768-2018.md) – Prezes UODO, 2020-02-18
+- Decyzje organów: ["H&M – profilowanie pracowników centrum serwisowego w Norymberdze"](../zrodla/decyzje-organow/de-hmbbfdi/2020-10-01-hm-pracownicy.md) – HmbBfDI (DE), 2020-10-01
 - Decyzje organów: ["DS.523.7376.2021" "nakaz, upomnienie – art. 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_7376-2021.md) – Prezes UODO, 2022-04-27
 - Decyzje organów: ["DS.523.7988.2021" "umorzenie, upomnienie – art. 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_7988-2021.md) – Prezes UODO, 2022-07-13
 - Decyzje organów: ["DS.523.2704.2022" "upomnienie – art. 6, 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_2704-2022.md) – Prezes UODO, 2022-11-25
 - Decyzje organów: ["DKN.5112.5.2021" "nakaz, nałożenie kary (45 697,00 zł) – art. 5, 6, 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/dkn_5112_5-2021.md) – Prezes UODO, 2022-11-30
 - Decyzje organów: ["DKN.5131.32.2023" "nakaz, nałożenie kary (100 000 zł) – art. 5, 9, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_32-2023.md) – Prezes UODO, 2023-12-20
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
 - Decyzje organów: ["DKN.5131.33.2023" "nakaz, nałożenie kary (85.000 zł) – art. 5, 9, 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_33-2023.md) – Prezes UODO, 2024-09-02
+- Decyzje organów: ["Foodinho – algorytmy zarządzania pracą dostawców (riderów), biometria, geolokalizacja"](../zrodla/decyzje-organow/it-garante/2024-11-22-foodinho-riderzy.md) – Garante (IT), 2024-11-22
 - Decyzje organów: ["DKN.5131.4.2024" "nałożenie kary (687 534,75 zł + 458 356,50 zł) – art. 5, 9, 13, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_4-2024.md) – Prezes UODO, 2025-01-17
 - Decyzje organów: ["DS.523.4750.2023" "umorzenie, nałożenie kary (75.000 zł) – art. 6, 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/ds_523_4750-2023.md) – Prezes UODO, 2025-03-19
 - Decyzje organów: ["DKN.5131.10.2025" "nakaz, upomnienie – art. 5, 6, 9 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_10-2025.md) – Prezes UODO, 2025-08-07
@@ -334,7 +352,12 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-307/22 FT / DW (kopia dokumentacji medycznej)](../zrodla/orzecznictwo/tsue/c-307-22.md) – TSUE (pierwsza izba), 2023-10-26
 - Orzecznictwo: [C-757/22 Meta Platforms Ireland / Verbraucherzentrale Bundesverband (II)](../zrodla/orzecznictwo/tsue/c-757-22.md) – TSUE (czwarta izba), 2024-07-11
 - Orzecznictwo: [C-526/24 Brillen Rottler / TC](../zrodla/orzecznictwo/tsue/c-526-24.md) – TSUE (czwarta izba), 2026-03-19
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["EROD 1/2021" "WhatsApp – przejrzystość"](../zrodla/decyzje-organow/edpb-art65/2021-07-28-1-2021.md) – EROD, 2021-07-28
+- Decyzje organów: ["Spotify – realizacja prawa dostępu"](../zrodla/decyzje-organow/se-imy/2023-06-13-spotify-prawo-dostepu.md) – IMY (SE), 2023-06-13
+- Decyzje organów: ["Amazon France Logistique – nadmierny monitoring pracowników magazynów"](../zrodla/decyzje-organow/fr-cnil/2024-01-amazon-france-logistique.md) – CNIL (FR), 2024-01
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Decyzje organów: [Właściciel Tesli – tryb Sentry (Wächter-Modus)](../zrodla/decyzje-organow/at-dsb/2025-09-29-tesla-sentry.md) – DSB (AT), 2025-09-29
 - Wytyczne: [WP260 rev.01 "Wytyczne w sprawie przejrzystości na podstawie rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-04-wp260-przejrzystosc.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-04-11
 - Wytyczne: [3/2019 "Wytyczne 3/2019 w sprawie przetwarzania danych osobowych przez urządzenia wideo"](../zrodla/wytyczne/edpb/2020-01-wytyczne-3-2019-urzadzenia-wideo.md) – EROD, 2020-01-29
@@ -354,10 +377,16 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-422/24 IMY / Storstockholms Lokaltrafik](../zrodla/orzecznictwo/tsue/c-422-24.md) – TSUE (pierwsza izba), 2025-12-18
 - Orzecznictwo: [C-484/24 NTH Haustechnik / EM](../zrodla/orzecznictwo/tsue/c-484-24.md) – TSUE (piąta izba), 2026-06-18
 - Decyzje organów: ["ZSPU.421.2.2018" "nakaz, umorzenie – art. 13, 30 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspu_421_2-2018.md) – Prezes UODO, 2019-04-06
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["EROD 1/2021" "WhatsApp – przejrzystość"](../zrodla/decyzje-organow/edpb-art65/2021-07-28-1-2021.md) – EROD, 2021-07-28
 - Decyzje organów: ["DS.523.2332.2021" "nakaz, odmowa – art. 13 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_2332-2021.md) – Prezes UODO, 2022-01-24
 - Decyzje organów: ["DS.523.399.2021" "nakaz, upomnienie – art. 13 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_399-2021.md) – Prezes UODO, 2022-05-30
+- Decyzje organów: ["Amazon France Logistique – nadmierny monitoring pracowników magazynów"](../zrodla/decyzje-organow/fr-cnil/2024-01-amazon-france-logistique.md) – CNIL (FR), 2024-01
+- Decyzje organów: ["LinkedIn Ireland – reklama behawioralna bez podstawy prawnej"](../zrodla/decyzje-organow/ie-dpc/2024-10-24-linkedin.md) – DPC (IE), 2024-10-24
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
+- Decyzje organów: ["Foodinho – algorytmy zarządzania pracą dostawców (riderów), biometria, geolokalizacja"](../zrodla/decyzje-organow/it-garante/2024-11-22-foodinho-riderzy.md) – Garante (IT), 2024-11-22
 - Decyzje organów: ["DKN.5131.4.2024" "nałożenie kary (687 534,75 zł + 458 356,50 zł) – art. 5, 9, 13, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_4-2024.md) – Prezes UODO, 2025-01-17
+- Decyzje organów: ["TikTok – zdalny dostęp z Chin do danych użytkowników z EOG"](../zrodla/decyzje-organow/ie-dpc/2025-05-02-tiktok-transfery-chiny.md) – DPC (IE), 2025-05-02
 - Decyzje organów: [Właściciel Tesli – tryb Sentry (Wächter-Modus)](../zrodla/decyzje-organow/at-dsb/2025-09-29-tesla-sentry.md) – DSB (AT), 2025-09-29
 - Decyzje organów: ["DKN.5112.11.2021" "umorzenie, upomnienie – art. 5, 13, 28, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5112_11-2021.md) – Prezes UODO, 2025-11-06
 - Decyzje organów: ["DKN.5112.13.2023" "nakaz, upomnienie, nałożenie kary (975 zł) – art. 5, 13, 28, 30, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2026/dkn_5112_13-2023.md) – Prezes UODO, 2026-02-27
@@ -375,8 +404,11 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-413/23 P EIOD / SRB](../zrodla/orzecznictwo/tsue/c-413-23-p.md) – TSUE (pierwsza izba), 2025-09-04
 - Orzecznictwo: [C-422/24 IMY / Storstockholms Lokaltrafik](../zrodla/orzecznictwo/tsue/c-422-24.md) – TSUE (pierwsza izba), 2025-12-18
 - Decyzje organów: ["ZSPR.421.3.2018" "nakaz, nałożenie kary (943.470,00 zł) – art. 14 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspr_421_3-2018.md) – Prezes UODO, 2019-03-15
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["EROD 1/2021" "WhatsApp – przejrzystość"](../zrodla/decyzje-organow/edpb-art65/2021-07-28-1-2021.md) – EROD, 2021-07-28
 - Decyzje organów: ["DKE.523.18.2021" "nakaz, odmowa – art. 14 RODO"](../zrodla/decyzje-organow/pl-uodo/2021/dke_523_18-2021.md) – Prezes UODO, 2021-08-24
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
+- Decyzje organów: ["LinkedIn Ireland – reklama behawioralna bez podstawy prawnej"](../zrodla/decyzje-organow/ie-dpc/2024-10-24-linkedin.md) – DPC (IE), 2024-10-24
 - Wytyczne: [WP260 rev.01 "Wytyczne w sprawie przejrzystości na podstawie rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-04-wp260-przejrzystosc.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-04-11
 - Wytyczne: [10/2020 "Wytyczne 10/2020 w sprawie ograniczeń na podstawie art. 23 RODO"](../zrodla/wytyczne/edpb/2021-10-wytyczne-10-2020-ograniczenia-art-23.md) – EROD, 2021-10-13
 
@@ -395,7 +427,10 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-526/24 Brillen Rottler / TC](../zrodla/orzecznictwo/tsue/c-526-24.md) – TSUE (czwarta izba), 2026-03-19
 - Decyzje organów: ["ZSZZS.440.842.2018" "nakaz – art. 15 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zszzs_440_842-2018.md) – Prezes UODO, 2019-03-18
 - Decyzje organów: ["ZKE.440.89.2019" "nakaz, odmowa – art. 15 RODO"](../zrodla/decyzje-organow/pl-uodo/2020/zke_440_89-2019.md) – Prezes UODO, 2020-02-20
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["DS.523.4826.2020" "nakaz – art. 15 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/ds_523_4826-2020.md) – Prezes UODO, 2022-10-19
+- Decyzje organów: ["Spotify – realizacja prawa dostępu"](../zrodla/decyzje-organow/se-imy/2023-06-13-spotify-prawo-dostepu.md) – IMY (SE), 2023-06-13
+- Decyzje organów: ["Clearview AI – baza zdjęć twarzy do rozpoznawania"](../zrodla/decyzje-organow/nl-ap/2024-05-16-clearview.md) – AP (NL), 2024-05-16
 - Decyzje organów: ["DS.523.6794.2024" "odmowa – art. 15 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/ds_523_6794-2024.md) – Prezes UODO, 2025-01-31
 - Wytyczne: [WP251 rev.01 "Wytyczne w sprawie zautomatyzowanego podejmowania decyzji w indywidualnych przypadkach i profilowania do celów rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-02-wp251-profilowanie-art-22.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-02-06
 - Wytyczne: [8/2020 "Wytyczne 8/2020 dotyczące targetowania użytkowników mediów społecznościowych"](../zrodla/wytyczne/edpb/2021-04-wytyczne-8-2020-targetowanie-social-media.md) – EROD, 2021-04-13
@@ -423,6 +458,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-655/23 IP / Quirin Privatbank](../zrodla/orzecznictwo/tsue/c-655-23.md) – TSUE (czwarta izba), 2025-09-04
 - Orzecznictwo: [C-312/24 CL / Prokuratura na Republika Bulgaria (Darashev)](../zrodla/orzecznictwo/tsue/c-312-24.md) – TSUE (piąta izba), 2026-06-04
 - Orzecznictwo: [C-484/24 NTH Haustechnik / EM](../zrodla/orzecznictwo/tsue/c-484-24.md) – TSUE (piąta izba), 2026-06-18
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Decyzje organów: ["ZSPR.440.1055.2019" "upomnienie – art. 17 RODO"](../zrodla/decyzje-organow/pl-uodo/2022/zspr_440_1055-2019.md) – Prezes UODO, 2022-07-05
 - Wytyczne: [2/2019 "Wytyczne 2/2019 w sprawie przetwarzania danych osobowych na podstawie art. 6 ust. 1 lit. b) RODO w kontekście świadczenia usług online na rzecz osób, których dane dotyczą"](../zrodla/wytyczne/edpb/2019-10-wytyczne-2-2019-art-6-1-b-uslugi-online.md) – EROD, 2019-10-08
 - Wytyczne: [10/2020 "Wytyczne 10/2020 w sprawie ograniczeń na podstawie art. 23 RODO"](../zrodla/wytyczne/edpb/2021-10-wytyczne-10-2020-ograniczenia-art-23.md) – EROD, 2021-10-13
@@ -452,6 +488,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-131/12 Google Spain i Google](../zrodla/orzecznictwo/tsue/c-131-12.md) – TSUE (wielka izba), 2014-05-13
 - Orzecznictwo: [C-26/22, C-64/22 UF i AB / SCHUFA Holding (zwolnienie z długów)](../zrodla/orzecznictwo/tsue/c-26-22-c-64-22.md) – TSUE (pierwsza izba), 2023-12-07
 - Orzecznictwo: [C-394/23 Mousse / CNIL, SNCF Connect](../zrodla/orzecznictwo/tsue/c-394-23.md) – TSUE (pierwsza izba), 2025-01-09
+- Decyzje organów: ["Amazon Europe Core – reklama ukierunkowana"](../zrodla/decyzje-organow/lu-cnpd/2021-07-15-amazon-europe-core.md) – CNPD (LU), 2021-07-15
 - Wytyczne: [WP251 rev.01 "Wytyczne w sprawie zautomatyzowanego podejmowania decyzji w indywidualnych przypadkach i profilowania do celów rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-02-wp251-profilowanie-art-22.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-02-06
 - Wytyczne: [2/2019 "Wytyczne 2/2019 w sprawie przetwarzania danych osobowych na podstawie art. 6 ust. 1 lit. b) RODO w kontekście świadczenia usług online na rzecz osób, których dane dotyczą"](../zrodla/wytyczne/edpb/2019-10-wytyczne-2-2019-art-6-1-b-uslugi-online.md) – EROD, 2019-10-08
 - Wytyczne: [10/2020 "Wytyczne 10/2020 w sprawie ograniczeń na podstawie art. 23 RODO"](../zrodla/wytyczne/edpb/2021-10-wytyczne-10-2020-ograniczenia-art-23.md) – EROD, 2021-10-13
@@ -463,6 +500,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 
 - Orzecznictwo: [C-634/21 OQ / SCHUFA Holding (scoring)](../zrodla/orzecznictwo/tsue/c-634-21.md) – TSUE (pierwsza izba), 2023-12-07
 - Orzecznictwo: [C-203/22 CK / Magistrat der Stadt Wien (Dun & Bradstreet)](../zrodla/orzecznictwo/tsue/c-203-22.md) – TSUE (pierwsza izba), 2025-02-27
+- Decyzje organów: ["Foodinho – algorytmy zarządzania pracą dostawców (riderów), biometria, geolokalizacja"](../zrodla/decyzje-organow/it-garante/2024-11-22-foodinho-riderzy.md) – Garante (IT), 2024-11-22
 - Wytyczne: [WP251 rev.01 "Wytyczne w sprawie zautomatyzowanego podejmowania decyzji w indywidualnych przypadkach i profilowania do celów rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2018-02-wp251-profilowanie-art-22.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2018-02-06
 - Wytyczne: [10/2020 "Wytyczne 10/2020 w sprawie ograniczeń na podstawie art. 23 RODO"](../zrodla/wytyczne/edpb/2021-10-wytyczne-10-2020-ograniczenia-art-23.md) – EROD, 2021-10-13
 - Wytyczne: [Wspólna opinia EROD–EIOD 2/2026 "EDPB-EDPS Joint Opinion 2/2026 on the Proposal for a Regulation as regards the simplification of the digital legislative framework (Digital Omnibus)"](../zrodla/wytyczne/edpb/2026-02-wspolna-opinia-2-2026-digital-omnibus.md) – EROD i EIOD, 2026-02-11
@@ -489,11 +527,13 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-492/23 X / Russmedia Digital, Inform Media Press](../zrodla/orzecznictwo/tsue/c-492-23.md) – TSUE (wielka izba), 2025-12-02
 - Decyzje organów: ["ZSPR.421.7.2019" "nakaz, nałożenie kary (201 559,50 zł) – art. 5, 6, 24 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspr_421_7-2019.md) – Prezes UODO, 2019-10-16
 - Decyzje organów: ["ZSPU.421.3.2019" "nakaz, nałożenie kary (40.000 zł) – art. 5, 24, 28, 30, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2019/zspu_421_3-2019.md) – Prezes UODO, 2019-10-18
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 
 ## Art. 25
 
 - Orzecznictwo: [C-492/23 X / Russmedia Digital, Inform Media Press](../zrodla/orzecznictwo/tsue/c-492-23.md) – TSUE (wielka izba), 2025-12-02
 - Decyzje organów: ["EROD 2/2023" "TikTok – dane dzieci, ustawienia domyślne i projektowanie"](../zrodla/decyzje-organow/edpb-art65/2023-08-02-2-2023.md) – EROD, 2023-08-02
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Decyzje organów: ["DKN.5131.5.2024" "nakaz, nałożenie kary (40 000 zł + 38 000 zł) – art. 5, 9, 25, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_5-2024.md) – Prezes UODO, 2025-12-29
 - Wytyczne: [WP248 rev.01 "Wytyczne dotyczące oceny skutków dla ochrony danych oraz pomagające ustalić, czy przetwarzanie „może powodować wysokie ryzyko” do celów rozporządzenia 2016/679"](../zrodla/wytyczne/wp29/2017-10-wp248-ocena-skutkow-dpia.md) – Grupa Robocza Art. 29 (przyjęte przez EROD 25.05.2018), 2017-10-04
 - Wytyczne: [4/2019 "Wytyczne 4/2019 dotyczące artykułu 25 – Uwzględnianie ochrony danych w fazie projektowania oraz domyślna ochrona danych"](../zrodla/wytyczne/edpb/2020-10-wytyczne-4-2019-privacy-by-design.md) – EROD, 2020-10-20
@@ -588,6 +628,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["DKN.5131.26.2023" "nałożenie kary (35 000 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_26-2023.md) – Prezes UODO, 2023-11-30
 - Decyzje organów: ["DKN.5131.32.2023" "nakaz, nałożenie kary (100 000 zł) – art. 5, 9, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_32-2023.md) – Prezes UODO, 2023-12-20
 - Decyzje organów: ["DKN.5131.34.2022" "nałożenie kary (50 000 zł) – art. 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2023/dkn_5131_34-2022.md) – Prezes UODO, 2023-12-20
+- Decyzje organów: ["Amazon France Logistique – nadmierny monitoring pracowników magazynów"](../zrodla/decyzje-organow/fr-cnil/2024-01-amazon-france-logistique.md) – CNIL (FR), 2024-01
 - Decyzje organów: ["ZSPR.421.2.2019 ZSPR.405.67.2019" "umorzenie, nałożenie kary (3 819 960 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/zspr_405_67-2019.md) – Prezes UODO, 2024-01-17
 - Decyzje organów: ["DKN.5131.32.2022" "nakaz, nałożenie kary (10 913 zł) – art. 5, 32, 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_32-2022.md) – Prezes UODO, 2024-04-24
 - Decyzje organów: ["DKN.5131.29.2023" "nakaz, nałożenie kary (238 345 zł) – art. 5, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_29-2023.md) – Prezes UODO, 2024-04-29
@@ -654,6 +695,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["DKN.5131.58.2022" "nałożenie kary (916,71 zł) – art. 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_58-2022.md) – Prezes UODO, 2024-04-30
 - Decyzje organów: ["DKN.5131.33.2023" "nakaz, nałożenie kary (85.000 zł) – art. 5, 9, 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_33-2023.md) – Prezes UODO, 2024-09-02
 - Decyzje organów: ["DKN.5131.1.2021" "nakaz, nałożenie kary (353 589 zł) – art. 5, 28, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_1-2021.md) – Prezes UODO, 2024-10-09
+- Decyzje organów: ["OpenAI – ChatGPT (podstawa trenowania, przejrzystość, weryfikacja wieku, naruszenie z 2023 r.)"](../zrodla/decyzje-organow/it-garante/2024-11-02-openai-chatgpt.md) – Garante (IT), 2024-11-02
 - Decyzje organów: ["DKN.5131.6.2024" "nakaz, nałożenie kary (29 684,04 zł) – art. 33, 34 RODO"](../zrodla/decyzje-organow/pl-uodo/2024/dkn_5131_6-2024.md) – Prezes UODO, 2024-11-26
 - Decyzje organów: ["DKN.5131.10.2023" "nakaz, nałożenie kary (29 043 zł + 4 630 zł) – art. 5, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_10-2023.md) – Prezes UODO, 2025-04-01
 - Decyzje organów: ["DKN.5131.30.2022" "upomnienie, nałożenie kary (5 000,00 zł + 10 000,00 zł) – art. 5, 28, 32, 33 RODO"](../zrodla/decyzje-organow/pl-uodo/2025/dkn_5131_30-2022.md) – Prezes UODO, 2025-06-03
@@ -826,6 +868,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 
 - Orzecznictwo: [C-311/18 Facebook Ireland i Schrems (Schrems II)](../zrodla/orzecznictwo/tsue/c-311-18.md) – TSUE (wielka izba), 2020-07-16
 - Decyzje organów: ["EROD 1/2023" "Meta – transfery danych z Facebooka do USA"](../zrodla/decyzje-organow/edpb-art65/2023-04-13-1-2023.md) – EROD, 2023-04-13
+- Decyzje organów: ["Uber – przekazywanie danych kierowców do USA bez mechanizmu transferu"](../zrodla/decyzje-organow/nl-ap/2024-08-26-uber-transfery-usa.md) – AP (NL), 2024-08-26
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
 - Wytyczne: [05/2021 "Wytyczne 05/2021 w sprawie wzajemnego oddziaływania między stosowaniem art. 3 a przepisami dotyczącymi przekazywania danych do państw trzecich zgodnie z rozdziałem V RODO"](../zrodla/wytyczne/edpb/2023-02-wytyczne-05-2021-art-3-a-transfery.md) – EROD, 2023-02-14
 
@@ -844,6 +887,8 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Prawo polskie: [art. 71 u.o.d.o. "Art. 71 ustawy o ochronie danych osobowych"](../zrodla/pl/ustawa-odo-2018/art-071.md) – Sejm RP, 2018-05-10
 - Orzecznictwo: [C-311/18 Facebook Ireland i Schrems (Schrems II)](../zrodla/orzecznictwo/tsue/c-311-18.md) – TSUE (wielka izba), 2020-07-16
 - Decyzje organów: ["EROD 1/2023" "Meta – transfery danych z Facebooka do USA"](../zrodla/decyzje-organow/edpb-art65/2023-04-13-1-2023.md) – EROD, 2023-04-13
+- Decyzje organów: ["Uber – przekazywanie danych kierowców do USA bez mechanizmu transferu"](../zrodla/decyzje-organow/nl-ap/2024-08-26-uber-transfery-usa.md) – AP (NL), 2024-08-26
+- Decyzje organów: ["TikTok – zdalny dostęp z Chin do danych użytkowników z EOG"](../zrodla/decyzje-organow/ie-dpc/2025-05-02-tiktok-transfery-chiny.md) – DPC (IE), 2025-05-02
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
 - Wytyczne: [05/2021 "Wytyczne 05/2021 w sprawie wzajemnego oddziaływania między stosowaniem art. 3 a przepisami dotyczącymi przekazywania danych do państw trzecich zgodnie z rozdziałem V RODO"](../zrodla/wytyczne/edpb/2023-02-wytyczne-05-2021-art-3-a-transfery.md) – EROD, 2023-02-14
 - Wytyczne: [Pozostałe soft law – lista do sygnalizacji (bez not)](../zrodla/wytyczne/pozostale.md) – EROD / WP29 / UODO / EIOD, 2026-10-15
@@ -1219,6 +1264,8 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Prawo polskie: [art. 22³ KP "Art. 22³ Kodeksu pracy – monitoring poczty elektronicznej i inne formy monitoringu"](../zrodla/pl/kodeks-pracy/art-22-3.md) – Sejm RP, 1974-06-26
 - Orzecznictwo: [C-34/21 Hauptpersonalrat der Lehrerinnen und Lehrer](../zrodla/orzecznictwo/tsue/c-34-21.md) – TSUE (pierwsza izba), 2023-03-30
 - Orzecznictwo: [C-65/23 MK / K GmbH](../zrodla/orzecznictwo/tsue/c-65-23.md) – TSUE (ósma izba), 2024-12-19
+- Decyzje organów: ["H&M – profilowanie pracowników centrum serwisowego w Norymberdze"](../zrodla/decyzje-organow/de-hmbbfdi/2020-10-01-hm-pracownicy.md) – HmbBfDI (DE), 2020-10-01
+- Decyzje organów: ["Foodinho – algorytmy zarządzania pracą dostawców (riderów), biometria, geolokalizacja"](../zrodla/decyzje-organow/it-garante/2024-11-22-foodinho-riderzy.md) – Garante (IT), 2024-11-22
 
 ## Art. 89
 
