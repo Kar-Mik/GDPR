@@ -23,10 +23,12 @@ Ustalone z użytkownikiem 2026-10-15. Do repozytorium trafiają wyłącznie doku
 | 7 | UODO – opinie do projektów aktów (art. 57 ust. 1 lit. c RODO), wystąpienia (art. 52 u.o.d.o.), sprawozdania roczne | uodo.gov.pl | sygnały problemów w prawie sektorowym | `wytyczne/uodo/` |
 | 8 | Zatwierdzone kodeksy postępowania i certyfikacja | rejestry UODO i EROD | wiążące dla członków kodeksu | `kodeksy-certyfikacja/` |
 | 9 | EIOD (EDPS) – opinie legislacyjne (art. 42 rozp. 2018/1725), wytyczne dla instytucji UE, TechDispatch | edps.europa.eu | **punktowo**: cel nowych aktów UE; wytyczne EUDPR pomocniczo tam, gdzie przepisy odpowiadają RODO | `wytyczne/edps/` |
-| 10 | Wytyczne organów zagranicznych (CNIL, AP, ICO) | strony organów | tylko ilustracja; ICO – UK GDPR, ostrożnie | `wytyczne/zagraniczne/` |
+| 10 | Wytyczne organów zagranicznych (CNIL, AP, ICO) | strony organów | tylko ilustracja (metodyka, praktyka); ICO – UK GDPR, ostrożnie | `wytyczne/zagraniczne/<kod państwa>-<organ>/` (np. `fr-cnil/`) |
 
 Pomijamy: sprawozdania roczne EROD i EIOD.
 
 ## Dostęp techniczny
 
 Środowisko pracy nie łączy się bezpośrednio z edpb.europa.eu, ec.europa.eu, uodo.gov.pl, edps.europa.eu (stan 2026-10-15). Pobieranie: przez przeglądarkę na komputerze użytkownika albo po dodaniu domen do dozwolonych w ustawieniach.
+
+To samo dotyczy cnil.fr (stan 2026-12-10). Treść PDF da się odczytać narzędziem do stron WWW, ale bez pobrania pliku – nie ma wtedy sumy SHA-256, a nota dostaje `weryfikacja: do weryfikacji` z opisem sposobu odczytu.

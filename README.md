@@ -32,7 +32,7 @@ zrodla/
     at-dsb/                  austriacka Datenschutzbehörde
     edpb-art65/              wiążące decyzje EROD
     …                        kolejne organy: kod państwa + skrót organu
-  wytyczne/                  soft law (etap 2) – źródła i zasady: wytyczne/ZRODLA.md
+  wytyczne/                  soft law (etap 2): edpb/, wp29/, zagraniczne/ – źródła i zasady: wytyczne/ZRODLA.md
   kodeksy-certyfikacja/      kodeksy postępowania, certyfikacja (etap 2)
   zmiany/                    projekty zmian (etap 3)
 indeksy/
@@ -51,7 +51,7 @@ indeksy/
 | Wyroki NSA/WSA | 108 sygnatur w sprawach 84 decyzji UODO ze skutkiem wg portalu UODO – sygnalizacyjnie, bez tekstów (odesłanie do CBOSA) |
 | Decyzje organów | UODO – 585 decyzji (metadane: status, kara, rozstrzygnięcie, artykuły RODO, sygnatury wyroków; skróty sentencji 136 decyzji z karą; bez pełnych tekstów); EROD – 12 wiążących decyzji (art. 65, 66 ust. 2) – noty; DSB (AT) – Tesla Sentry; bazy zewnętrzne (CMS, EROD) – tylko przypomnienie |
 | Prawo polskie | ustawa o ochronie danych osobowych z 2018 r. – zaimportowana (tekst jednolity 2019 + zmiany z 2026 r.), zweryfikowana sumą kontrolną; komunikat Prezesa UODO – wykaz operacji wymagających DPIA (M.P. 2019 poz. 666); Kodeks pracy art. 22¹–22³ (t.j. 2026) i Prawo komunikacji elektronicznej art. 398–400 – zaimportowane; pozostałe ustawy sektorowe – rejestr |
-| Soft law | etap 2 w toku – noty z tezami (numery punktów sprawdzone z PDF) dla 23 dokumentów: 16 wytycznych EROD (w tym 1/2024 i 01/2025 jako projekty), rekomendacje 01/2020, opinia 28/2024, wspólna opinia EROD–EIOD 2/2026, WP29: WP243, WP248, WP251, WP260; pozostałe dokumenty EROD/WP29, raporty CEF, opinie z art. 64, poradniki UODO – lista do sygnalizacji `zrodla/wytyczne/pozostale.md`; źródła i zasady: `zrodla/wytyczne/ZRODLA.md` |
+| Soft law | etap 2 w toku – noty z tezami (numery punktów sprawdzone z PDF) dla 23 dokumentów: 16 wytycznych EROD (w tym 1/2024 i 01/2025 jako projekty), rekomendacje 01/2020, opinia 28/2024, wspólna opinia EROD–EIOD 2/2026, WP29: WP243, WP248, WP251, WP260; organy zagraniczne: przewodnik CNIL o ocenie skutków transferu (TIA, 2025) – nota z tezami i skrótem metodyki, numery stron do potwierdzenia z PDF; pozostałe dokumenty EROD/WP29, raporty CEF, opinie z art. 64, poradniki UODO – lista do sygnalizacji `zrodla/wytyczne/pozostale.md`; źródła i zasady: `zrodla/wytyczne/ZRODLA.md` |
 | Kodeksy, certyfikacja | etap 2 |
 | Digital Omnibus | notatka o stanie prac |
 

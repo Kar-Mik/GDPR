@@ -577,6 +577,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["DKN.5131.5.2025" "nałożenie kary (21 000 zł + 12 500 zł) – art. 5, 28, 32 RODO"](../zrodla/decyzje-organow/pl-uodo/2026/dkn_5131_5-2025.md) – Prezes UODO, 2026-05-25
 - Decyzje organów: ["DKN.5131.12.2022" "decyzja – art. 28, 32, 35 RODO"](../zrodla/decyzje-organow/pl-uodo/2026/dkn_5131_12-2022.md) – Prezes UODO, 2026-06-11
 - Wytyczne: [07/2020 "Wytyczne 07/2020 dotyczące pojęć administratora i podmiotu przetwarzającego zawartych w RODO"](../zrodla/wytyczne/edpb/2020-07-wytyczne-07-2020-administrator-podmiot-przetwarzajacy.md) – EROD, 2021-07-07
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 
 ## Art. 29
 
@@ -871,6 +872,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["Uber – przekazywanie danych kierowców do USA bez mechanizmu transferu"](../zrodla/decyzje-organow/nl-ap/2024-08-26-uber-transfery-usa.md) – AP (NL), 2024-08-26
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
 - Wytyczne: [05/2021 "Wytyczne 05/2021 w sprawie wzajemnego oddziaływania między stosowaniem art. 3 a przepisami dotyczącymi przekazywania danych do państw trzecich zgodnie z rozdziałem V RODO"](../zrodla/wytyczne/edpb/2023-02-wytyczne-05-2021-art-3-a-transfery.md) – EROD, 2023-02-14
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 
 ## Art. 45
 
@@ -878,6 +880,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Orzecznictwo: [C-362/14 Schrems (I)](../zrodla/orzecznictwo/tsue/c-362-14.md) – TSUE (wielka izba), 2015-10-06
 - Orzecznictwo: [C-311/18 Facebook Ireland i Schrems (Schrems II)](../zrodla/orzecznictwo/tsue/c-311-18.md) – TSUE (wielka izba), 2020-07-16
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 - Wytyczne: [Pozostałe soft law – lista do sygnalizacji (bez not)](../zrodla/wytyczne/pozostale.md) – EROD / WP29 / UODO / EIOD, 2026-10-15
 
 ## Art. 46
@@ -891,12 +894,14 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 - Decyzje organów: ["TikTok – zdalny dostęp z Chin do danych użytkowników z EOG"](../zrodla/decyzje-organow/ie-dpc/2025-05-02-tiktok-transfery-chiny.md) – DPC (IE), 2025-05-02
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
 - Wytyczne: [05/2021 "Wytyczne 05/2021 w sprawie wzajemnego oddziaływania między stosowaniem art. 3 a przepisami dotyczącymi przekazywania danych do państw trzecich zgodnie z rozdziałem V RODO"](../zrodla/wytyczne/edpb/2023-02-wytyczne-05-2021-art-3-a-transfery.md) – EROD, 2023-02-14
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 - Wytyczne: [Pozostałe soft law – lista do sygnalizacji (bez not)](../zrodla/wytyczne/pozostale.md) – EROD / WP29 / UODO / EIOD, 2026-10-15
 
 ## Art. 47
 
 - Prawo polskie: [art. 56 u.o.d.o. "Art. 56 ustawy o ochronie danych osobowych"](../zrodla/pl/ustawa-odo-2018/art-056.md) – Sejm RP, 2018-05-10
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 - Wytyczne: [Pozostałe soft law – lista do sygnalizacji (bez not)](../zrodla/wytyczne/pozostale.md) – EROD / WP29 / UODO / EIOD, 2026-10-15
 
 ## Art. 48
@@ -906,6 +911,7 @@ Akty wykonawcze: `zrodla/ue/akty-wykonawcze/rejestr.md`. Wytyczne: `zrodla/wytyc
 ## Art. 49
 
 - Wytyczne: [Rekomendacje 01/2020 "Zalecenia 01/2020 dotyczące środków uzupełniających narzędzia przekazywania w celu zapewnienia zgodności z unijnym stopniem ochrony danych osobowych"](../zrodla/wytyczne/edpb/2021-06-rekomendacje-01-2020-srodki-uzupelniajace-transfery.md) – EROD, 2021-06-18
+- Wytyczne: ["Przewodnik praktyczny TIA – ocena skutków transferu danych (Transfer Impact Assessment)"](../zrodla/wytyczne/zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) – CNIL (FR), 2025-01
 - Wytyczne: [Pozostałe soft law – lista do sygnalizacji (bez not)](../zrodla/wytyczne/pozostale.md) – EROD / WP29 / UODO / EIOD, 2026-10-15
 
 ## Art. 51

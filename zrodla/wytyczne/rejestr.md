@@ -2,7 +2,7 @@
 id: wytyczne-rejestr
 typ: rejestr
 tytul: Soft law – rejestr (etap 2)
-organ: EROD / WP29 / UODO
+organ: EROD / WP29 / UODO / organy zagraniczne
 data: 2026-10-08
 status: obowiazuje
 artykuly_rodo: [70(1)(e)]
@@ -57,3 +57,11 @@ Uwaga (lista EROD „Endorsed WP29 Guidelines”, 2026-10-15): WP259 (zgoda) zas
 ## UODO
 
 Poradniki i komunikaty Prezesa UODO – do zebrania (źródło: https://uodo.gov.pl).
+
+## Organy zagraniczne
+
+Wytyczne organów nadzorczych innych państw – metodyka i ilustracja praktyki, nie wiążą w Polsce (zasady: [`ZRODLA.md`](ZRODLA.md), poz. 10).
+
+| Organ | Dokument | Artykuły RODO | Nota |
+|---|---|---|---|
+| CNIL (FR) | przewodnik praktyczny TIA – ocena skutków transferu (wersja ostateczna, I 2025; tekst EN) | 28, 44–47, 49 | [nota](zagraniczne/fr-cnil/2025-01-przewodnik-tia.md) |
